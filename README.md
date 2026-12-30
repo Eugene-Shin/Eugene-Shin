@@ -34,6 +34,18 @@ Bachelor of Engineering in Computer Science and Engineering
 
 ## 📂 Projects
 
+### 🧾 Tieout
+<img width="1280" alt="Tieout verification result screen listing mismatched amounts for a fictional company" src="./assets/tieout.png" />
+
+**Backend & AI Developer** | *Dec. 2026 – Present* · Personal Project <br>
+*Service That Finds Mismatched Figures in Korean Corporate Filings and Shows the Evidence* · [tieout.kr](https://tieout.kr/) · [repository](https://github.com/Eugene-Shin/tieout)
+
+- **Rule Engine:** Compares amounts across financial statements, notes, audit reports, and XBRL in code, with every rule tied to an official source; the LLM never decides a figure.
+- **LLM Harness:** Uses the model only to match differently named accounts and suggest causes of mismatched totals, then verifies answers in code and retries up to twice.
+- **Model Training:** Fine-tuning Gemma 4 26B A4B with QLoRA through SFT and GRPO on about 8,000 problems built from filings, using code-graded rewards (RLVR).
+- **Service Architecture:** Split into Next.js, Spring Boot, and Python workers with a PostgreSQL job queue; under a 200-user load test on the 4 GB production server, 95% of result queries finished within 16 ms with no failures.
+- **Security:** Opens unpublished filings in an isolated container with no internet or database access and deletes them after verification.
+
 ### 🛰️ Seoul InSAR Land Subsidence Monitoring System
 
 **Backend Developer** | *Sep. 2026 – Dec. 2026* · ALL4LAND DX Lab <br>
